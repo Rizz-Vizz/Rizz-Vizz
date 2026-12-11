@@ -48,7 +48,7 @@ Alongside projects, I am building lab material for junior engineering students o
 
 | Project | What it is | Tools |
 |---|---|---|
-| [STM32F411 development board](https://github.com/Rizz-Vizz/stm32f411-dev-board) | Custom 4 layer board with an MPU-6050 IMU. I did the schematic, layout and manufacturing files, then brought up the power rails and wrote bare metal C for I2C communication with the IMU. | Altium Designer, STM32F411, ARM Cortex-M4, C |
+| [STM32F411 development board](https://github.com/Rizz-Vizz/stm32f411-dev-board) | Custom 4-layer board designed in Altium Designer with an STM32F411CEU6, MPU-6050 IMU, 3.3 V LDO power stage, USB, and SWD. Includes schematic capture, 4-layer layout, BOM, Pick & Place, and Gerber/drill fabrication files. | Altium Designer, STM32F411, Gerbers, BOM |
 | [RISC-V RV32I core](https://github.com/Rizz-Vizz/riscv-rv32i-core) | Single cycle processor with all 47 base instructions, memory mapped UART and GPIO, and a toolchain that runs compiled C programs. Timing problems were found in GTKWave. | Verilog, Icarus Verilog, GTKWave, C |
 | [Tilt air mouse](https://github.com/Rizz-Vizz/tilt-air-mouse-mcxn236) | USB HID mouse on an NXP FRDM-MCXN236. Reads an I2C accelerometer, filters it, and turns tilt into cursor movement. A Python dashboard tunes it live. Measured 0 px idle drift and 30 of 30 clicks recognised. | C, ARM Cortex-M33, I2C, USB HID, UART, Python |
 | [Home Automation](https://github.com/Rizz-Vizz/Home-Automation) | Local-first smart home hub on an NXP FRDM-MCXN236 with FreeRTOS. Features hardware PWM lighting, PDM mic sound tracking, and a tamper-proof SHA-256 audit log in SPI flash. | C, FreeRTOS, NXP MCXN236, ARM Cortex-M33, SPI Flash, Node.js, React |
